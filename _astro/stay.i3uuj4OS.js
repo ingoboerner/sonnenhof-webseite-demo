@@ -1,0 +1,1 @@
+function e(e){return e&&/^\d{4}-\d{2}-\d{2}$/.test(e)&&!isNaN(Date.parse(e))?e:void 0}function t(e,t){return e&&/^\d{1,3}$/.test(e)?e:t}function n(n){return{arrival:e(n.arrival),departure:e(n.departure),adults:t(n.adults,`2`),children:t(n.children,`0`)}}export{n as t};

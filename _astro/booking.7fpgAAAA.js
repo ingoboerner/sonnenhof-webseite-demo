@@ -1,0 +1,1 @@
+var e=`2729-3350-3485`,t={de:2,en:1,sk:1,hu:6};function n(n,r){let{arrival:i,departure:a,adults:o,children:s}=r;return o+s>4?null:`https://www.easy-booking.at/bookingengine2/#/331/${t[n]}/${e}/${i}/${a}/${o}/${s}`}export{t as n,e as r,n as t};
